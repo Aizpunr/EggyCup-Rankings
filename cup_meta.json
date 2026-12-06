@@ -32,5 +32,14 @@
   "excluded": [
    "[ZET] Wheelie"
   ]
+ },
+ "Eggy 115": {
+  "map": "elbow",
+  "mapper": "vectortrajector",
+  "date": "2026-12-05",
+  "excluded": [
+   "[ZET] Wheelie",
+   "vectortrajector"
+  ]
  }
 }

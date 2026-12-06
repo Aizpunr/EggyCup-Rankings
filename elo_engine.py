@@ -176,6 +176,7 @@ CANONICAL = {
     'Roader': ['[BOB]Roader', '[OR] Roader'],
     'Shadynook': ['[CSC] Shadynook', '[CSC]Shadynook', '[LATE]Shadynook'],
     'Stick': ['[ZET]Stick', '[ZET] Stick'],
+    'Mr Croc': ['[ZET]Mr Croc', '[ZET] Mr Croc'],
     'Striking Vyper': ['[CTR]Striking Vyper'],
     'XpERt': ['[TBD]XpERt'],
     'Mμ': ['[CTR]Mμ', 'Mu'],

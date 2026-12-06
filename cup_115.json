@@ -1,0 +1,127 @@
+{
+  "cup": "Eggy 115",
+  "cup_num": 115,
+  "mapper": "vectortrajector",
+  "players": [
+    {
+      "pos": 1,
+      "name": "[KBW]microways",
+      "time": "36.13491",
+      "round": null
+    },
+    {
+      "pos": 2,
+      "name": "Minkus",
+      "time": "DNF",
+      "round": 10
+    },
+    {
+      "pos": 3,
+      "name": "Six",
+      "time": "37.5011",
+      "round": 9
+    },
+    {
+      "pos": 4,
+      "name": "[T7]Heart",
+      "time": "37.44612",
+      "round": 8
+    },
+    {
+      "pos": 5,
+      "name": "[CSC]OgelGames",
+      "time": "40.13654",
+      "round": 7
+    },
+    {
+      "pos": 6,
+      "name": "[CTR]GuAlexItar",
+      "time": "DNF",
+      "round": 6
+    },
+    {
+      "pos": 7,
+      "name": "Noxitu",
+      "time": "38.59769",
+      "round": 5
+    },
+    {
+      "pos": 8,
+      "name": "[MMM]Victor",
+      "time": "38.89952",
+      "round": 5
+    },
+    {
+      "pos": 9,
+      "name": "Shinikage221",
+      "time": "41.53146",
+      "round": 4
+    },
+    {
+      "pos": 10,
+      "name": "[ZET]maskeddog",
+      "time": "42.04385",
+      "round": 4
+    },
+    {
+      "pos": 11,
+      "name": "Akane",
+      "time": "41.72415",
+      "round": 3
+    },
+    {
+      "pos": 12,
+      "name": "[ZET]Stick",
+      "time": "DNF",
+      "round": 3
+    },
+    {
+      "pos": 13,
+      "name": "horan joe @%!@@! pakistan",
+      "time": "42.38826",
+      "round": 2
+    },
+    {
+      "pos": 14,
+      "name": "[CSC] variableferret",
+      "time": "DNF",
+      "round": 2
+    },
+    {
+      "pos": 14,
+      "name": "Gnomo",
+      "time": "DNF",
+      "round": 2
+    },
+    {
+      "pos": 14,
+      "name": "『Magda2212』",
+      "time": "DNF",
+      "round": 2
+    },
+    {
+      "pos": 17,
+      "name": "BrickEdwards",
+      "time": "DNF",
+      "round": 1
+    },
+    {
+      "pos": 17,
+      "name": "[ZET]vectortrajector",
+      "time": "DNF",
+      "round": 1
+    },
+    {
+      "pos": 17,
+      "name": "[MIB]Joe Beidl",
+      "time": "DNF",
+      "round": 1
+    },
+    {
+      "pos": 17,
+      "name": "[AC9K]agix",
+      "time": "DNF",
+      "round": 1
+    }
+  ]
+}
