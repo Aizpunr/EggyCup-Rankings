@@ -1,0 +1,121 @@
+{
+  "cup": "Eggy 114",
+  "cup_num": 114,
+  "mapper": "vectortrajector",
+  "players": [
+    {
+      "pos": 1,
+      "name": "justMaki",
+      "time": "38.77228",
+      "round": null
+    },
+    {
+      "pos": 2,
+      "name": "microways",
+      "time": "DNF",
+      "round": 10
+    },
+    {
+      "pos": 3,
+      "name": "Victor",
+      "time": "39.30036",
+      "round": 9
+    },
+    {
+      "pos": 4,
+      "name": "Minkus",
+      "time": "DNF",
+      "round": 8
+    },
+    {
+      "pos": 5,
+      "name": "LKat",
+      "time": "DNF",
+      "round": 7
+    },
+    {
+      "pos": 6,
+      "name": "Stick",
+      "time": "40.13648",
+      "round": 6
+    },
+    {
+      "pos": 7,
+      "name": "Orthros",
+      "time": "39.54240",
+      "round": 5
+    },
+    {
+      "pos": 8,
+      "name": "Mortishade",
+      "time": "40.30151",
+      "round": 5
+    },
+    {
+      "pos": 9,
+      "name": "OwlPlague",
+      "time": "40.21349",
+      "round": 4
+    },
+    {
+      "pos": 10,
+      "name": "Hang Chang-Pang",
+      "time": "40.30151",
+      "round": 4
+    },
+    {
+      "pos": 11,
+      "name": "OgelGames",
+      "time": "40.14748",
+      "round": 3
+    },
+    {
+      "pos": 12,
+      "name": "IronDragon111000",
+      "time": "40.31251",
+      "round": 3
+    },
+    {
+      "pos": 13,
+      "name": "Noxitu",
+      "time": "41.83073",
+      "round": 2
+    },
+    {
+      "pos": 14,
+      "name": "Dartho Mas",
+      "time": "DNF",
+      "round": 2
+    },
+    {
+      "pos": 14,
+      "name": "agix",
+      "time": "DNF",
+      "round": 2
+    },
+    {
+      "pos": 16,
+      "name": "Shinikage221",
+      "time": "43.94303",
+      "round": 1
+    },
+    {
+      "pos": 17,
+      "name": "maskeddog",
+      "time": "44.41610",
+      "round": 1
+    },
+    {
+      "pos": 18,
+      "name": "Milk Man",
+      "time": "45.10920",
+      "round": 1
+    },
+    {
+      "pos": 19,
+      "name": "BrickEdwards",
+      "time": "DNF",
+      "round": 1
+    }
+  ]
+}

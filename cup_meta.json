@@ -33,6 +33,15 @@
    "[ZET] Wheelie"
   ]
  },
+ "Eggy 114": {
+  "map": "The Right Gear*",
+  "mapper": "vectortrajector",
+  "date": "2026-11-21",
+  "excluded": [
+   "[ZET]vectortrajector"
+  ],
+  "note": "Reconstructed from GTR records (round-by-round finishes), not from a tracker log: best approximation. Five unnamed round-1 DNFs omitted."
+ },
  "Eggy 115": {
   "map": "elbow",
   "mapper": "vectortrajector",

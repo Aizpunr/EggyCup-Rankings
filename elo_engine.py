@@ -177,6 +177,7 @@ CANONICAL = {
     'Shadynook': ['[CSC] Shadynook', '[CSC]Shadynook', '[LATE]Shadynook'],
     'Stick': ['[ZET]Stick', '[ZET] Stick'],
     'Mr Croc': ['[ZET]Mr Croc', '[ZET] Mr Croc'],
+    'OgelGames': ['[CSC]OgelGames', '[CSC] OgelGames'],
     'Striking Vyper': ['[CTR]Striking Vyper'],
     'XpERt': ['[TBD]XpERt'],
     'Mμ': ['[CTR]Mμ', 'Mu'],
