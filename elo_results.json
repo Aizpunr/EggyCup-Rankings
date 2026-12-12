@@ -10,7 +10,7 @@
     {
       "rank": 1,
       "name": "microways",
-      "rating": 1832.2,
+      "rating": 1832.3,
       "cups": 22,
       "wins": 5,
       "podiums": {
@@ -20,7 +20,7 @@
       },
       "avg_position": 3.3,
       "best_finish": 1,
-      "peak_rating": 1832.2,
+      "peak_rating": 1832.3,
       "history": [
         {
           "cup": "Eggy 87",
@@ -151,7 +151,7 @@
         {
           "cup": "Eggy 115",
           "position": 1,
-          "rating": 1832.2,
+          "rating": 1832.3,
           "lobby_size": 20
         }
       ]
@@ -307,7 +307,7 @@
     {
       "rank": 4,
       "name": "Minkus",
-      "rating": 1752.4,
+      "rating": 1752.5,
       "cups": 23,
       "wins": 3,
       "podiums": {
@@ -317,7 +317,7 @@
       },
       "avg_position": 3.6,
       "best_finish": 1,
-      "peak_rating": 1752.4,
+      "peak_rating": 1752.5,
       "history": [
         {
           "cup": "Eggy 87",
@@ -454,7 +454,7 @@
         {
           "cup": "Eggy 115",
           "position": 2,
-          "rating": 1752.4,
+          "rating": 1752.5,
           "lobby_size": 20
         }
       ]
@@ -462,7 +462,7 @@
     {
       "rank": 5,
       "name": "Victor",
-      "rating": 1712.4,
+      "rating": 1712.5,
       "cups": 17,
       "wins": 0,
       "podiums": {
@@ -573,7 +573,7 @@
         {
           "cup": "Eggy 115",
           "position": 8,
-          "rating": 1712.4,
+          "rating": 1712.5,
           "lobby_size": 20
         }
       ]
@@ -693,7 +693,7 @@
     {
       "rank": 8,
       "name": "Stick",
-      "rating": 1664.7,
+      "rating": 1664.9,
       "cups": 24,
       "wins": 4,
       "podiums": {
@@ -846,7 +846,7 @@
         {
           "cup": "Eggy 115",
           "position": 12,
-          "rating": 1664.7,
+          "rating": 1664.9,
           "lobby_size": 20
         }
       ]
@@ -995,7 +995,7 @@
     {
       "rank": 12,
       "name": "agix",
-      "rating": 1590.8,
+      "rating": 1591.0,
       "cups": 13,
       "wins": 0,
       "podiums": {
@@ -1082,7 +1082,7 @@
         {
           "cup": "Eggy 115",
           "position": 17,
-          "rating": 1590.8,
+          "rating": 1591.0,
           "lobby_size": 20
         }
       ]
@@ -1167,7 +1167,7 @@
     {
       "rank": 14,
       "name": "GuAlexItar",
-      "rating": 1559.9,
+      "rating": 1560.1,
       "cups": 6,
       "wins": 0,
       "podiums": {
@@ -1212,7 +1212,7 @@
         {
           "cup": "Eggy 115",
           "position": 6,
-          "rating": 1559.9,
+          "rating": 1560.1,
           "lobby_size": 20
         }
       ]
@@ -1248,6 +1248,59 @@
     },
     {
       "rank": 16,
+      "name": "Heart-TGV",
+      "rating": 1552.2,
+      "cups": 6,
+      "wins": 0,
+      "podiums": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "avg_position": 6.3,
+      "best_finish": 4,
+      "peak_rating": 1552.2,
+      "history": [
+        {
+          "cup": "Eggy 105",
+          "position": 5,
+          "rating": 1518.6,
+          "lobby_size": 22
+        },
+        {
+          "cup": "Eggy 106",
+          "position": 8,
+          "rating": 1520.7,
+          "lobby_size": 22
+        },
+        {
+          "cup": "Eggy 107",
+          "position": 6,
+          "rating": 1527.2,
+          "lobby_size": 22
+        },
+        {
+          "cup": "Eggy 108",
+          "position": 8,
+          "rating": 1529.7,
+          "lobby_size": 24
+        },
+        {
+          "cup": "Eggy 109",
+          "position": 7,
+          "rating": 1532.8,
+          "lobby_size": 22
+        },
+        {
+          "cup": "Eggy 115",
+          "position": 4,
+          "rating": 1552.2,
+          "lobby_size": 20
+        }
+      ]
+    },
+    {
+      "rank": 17,
       "name": "MALIYO",
       "rating": 1551.1,
       "cups": 7,
@@ -1306,7 +1359,7 @@
       ]
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "brrryy",
       "rating": 1548.3,
       "cups": 5,
@@ -1353,7 +1406,7 @@
       ]
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "Azalea",
       "rating": 1547.9,
       "cups": 7,
@@ -1412,7 +1465,7 @@
       ]
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "Quickracer10",
       "rating": 1544.9,
       "cups": 1,
@@ -1435,7 +1488,7 @@
       ]
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "FINSTER83",
       "rating": 1540.5,
       "cups": 4,
@@ -1476,7 +1529,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "Orthros",
       "rating": 1536.5,
       "cups": 4,
@@ -1517,7 +1570,7 @@
       ]
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "PlusMicron",
       "rating": 1533.4,
       "cups": 7,
@@ -1576,56 +1629,9 @@
       ]
     },
     {
-      "rank": 23,
-      "name": "Heart-TGV",
-      "rating": 1532.8,
-      "cups": 5,
-      "wins": 0,
-      "podiums": {
-        "gold": 0,
-        "silver": 0,
-        "bronze": 0
-      },
-      "avg_position": 6.8,
-      "best_finish": 5,
-      "peak_rating": 1532.8,
-      "history": [
-        {
-          "cup": "Eggy 105",
-          "position": 5,
-          "rating": 1518.6,
-          "lobby_size": 22
-        },
-        {
-          "cup": "Eggy 106",
-          "position": 8,
-          "rating": 1520.7,
-          "lobby_size": 22
-        },
-        {
-          "cup": "Eggy 107",
-          "position": 6,
-          "rating": 1527.2,
-          "lobby_size": 22
-        },
-        {
-          "cup": "Eggy 108",
-          "position": 8,
-          "rating": 1529.7,
-          "lobby_size": 24
-        },
-        {
-          "cup": "Eggy 109",
-          "position": 7,
-          "rating": 1532.8,
-          "lobby_size": 22
-        }
-      ]
-    },
-    {
       "rank": 24,
       "name": "Six",
-      "rating": 1532.6,
+      "rating": 1532.8,
       "cups": 2,
       "wins": 0,
       "podiums": {
@@ -1635,7 +1641,7 @@
       },
       "avg_position": 7.0,
       "best_finish": 3,
-      "peak_rating": 1532.6,
+      "peak_rating": 1532.8,
       "history": [
         {
           "cup": "Eggy 104",
@@ -1646,7 +1652,7 @@
         {
           "cup": "Eggy 115",
           "position": 3,
-          "rating": 1532.6,
+          "rating": 1532.8,
           "lobby_size": 20
         }
       ]
@@ -1712,29 +1718,6 @@
     },
     {
       "rank": 26,
-      "name": "[T7]Heart",
-      "rating": 1521.9,
-      "cups": 1,
-      "wins": 0,
-      "podiums": {
-        "gold": 0,
-        "silver": 0,
-        "bronze": 0
-      },
-      "avg_position": 4.0,
-      "best_finish": 4,
-      "peak_rating": 1521.9,
-      "history": [
-        {
-          "cup": "Eggy 115",
-          "position": 4,
-          "rating": 1521.9,
-          "lobby_size": 20
-        }
-      ]
-    },
-    {
-      "rank": 27,
       "name": "lerollman",
       "rating": 1518.9,
       "cups": 1,
@@ -1757,7 +1740,7 @@
       ]
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "MackCheesy",
       "rating": 1518.4,
       "cups": 3,
@@ -1792,7 +1775,7 @@
       ]
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "A Broken Forklift",
       "rating": 1517.7,
       "cups": 1,
@@ -1815,7 +1798,7 @@
       ]
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "wunderBarr",
       "rating": 1517.6,
       "cups": 4,
@@ -1856,7 +1839,7 @@
       ]
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "ZOMAN",
       "rating": 1517.4,
       "cups": 2,
@@ -1885,9 +1868,9 @@
       ]
     },
     {
-      "rank": 32,
+      "rank": 31,
       "name": "OgelGames",
-      "rating": 1515.4,
+      "rating": 1515.5,
       "cups": 5,
       "wins": 0,
       "podiums": {
@@ -1897,7 +1880,7 @@
       },
       "avg_position": 10.2,
       "best_finish": 5,
-      "peak_rating": 1515.4,
+      "peak_rating": 1515.5,
       "history": [
         {
           "cup": "Eggy 109",
@@ -1926,13 +1909,13 @@
         {
           "cup": "Eggy 115",
           "position": 5,
-          "rating": 1515.4,
+          "rating": 1515.5,
           "lobby_size": 20
         }
       ]
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "bomboclat_lover2007",
       "rating": 1513.4,
       "cups": 1,
@@ -1955,9 +1938,9 @@
       ]
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "Noxitu",
-      "rating": 1509.7,
+      "rating": 1509.9,
       "cups": 20,
       "wins": 0,
       "podiums": {
@@ -2086,13 +2069,13 @@
         {
           "cup": "Eggy 115",
           "position": 7,
-          "rating": 1509.7,
+          "rating": 1509.9,
           "lobby_size": 20
         }
       ]
     },
     {
-      "rank": 35,
+      "rank": 34,
       "name": "[D34D] An Actual g00se",
       "rating": 1508.6,
       "cups": 1,
@@ -2115,7 +2098,7 @@
       ]
     },
     {
-      "rank": 36,
+      "rank": 35,
       "name": "OwlPlague",
       "rating": 1508.4,
       "cups": 2,
@@ -2144,7 +2127,7 @@
       ]
     },
     {
-      "rank": 37,
+      "rank": 36,
       "name": "redal",
       "rating": 1507.0,
       "cups": 1,
@@ -2167,7 +2150,7 @@
       ]
     },
     {
-      "rank": 38,
+      "rank": 37,
       "name": "AndMe",
       "rating": 1505.8,
       "cups": 2,
@@ -2196,7 +2179,7 @@
       ]
     },
     {
-      "rank": 39,
+      "rank": 38,
       "name": "JobW",
       "rating": 1505.7,
       "cups": 1,
@@ -2219,7 +2202,7 @@
       ]
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "Baul Plart",
       "rating": 1504.0,
       "cups": 1,
@@ -2242,7 +2225,7 @@
       ]
     },
     {
-      "rank": 41,
+      "rank": 40,
       "name": "RoundNzt",
       "rating": 1503.8,
       "cups": 1,
@@ -2265,7 +2248,7 @@
       ]
     },
     {
-      "rank": 42,
+      "rank": 41,
       "name": "stindt",
       "rating": 1503.7,
       "cups": 1,
@@ -2288,7 +2271,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "Shadynook",
       "rating": 1501.7,
       "cups": 1,
@@ -2311,7 +2294,7 @@
       ]
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "jofk2415",
       "rating": 1501.6,
       "cups": 1,
@@ -2334,7 +2317,7 @@
       ]
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "Butter",
       "rating": 1500.0,
       "cups": 1,
@@ -2357,7 +2340,7 @@
       ]
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "DeeDeeNaNaNa",
       "rating": 1498.6,
       "cups": 1,
@@ -2380,7 +2363,7 @@
       ]
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "Hang Chang-Pang",
       "rating": 1498.2,
       "cups": 1,
@@ -2403,7 +2386,7 @@
       ]
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "Seanbrob",
       "rating": 1498.1,
       "cups": 1,
@@ -2426,7 +2409,7 @@
       ]
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "LILWOOLEY",
       "rating": 1498.1,
       "cups": 1,
@@ -2449,7 +2432,7 @@
       ]
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "Gimpel",
       "rating": 1496.4,
       "cups": 6,
@@ -2502,7 +2485,7 @@
       ]
     },
     {
-      "rank": 51,
+      "rank": 50,
       "name": "[ZET][CTR] TheBamboozler",
       "rating": 1495.5,
       "cups": 2,
@@ -2531,9 +2514,9 @@
       ]
     },
     {
-      "rank": 52,
+      "rank": 51,
       "name": "horan joe @%!@@! pakistan",
-      "rating": 1492.4,
+      "rating": 1492.5,
       "cups": 1,
       "wins": 0,
       "podiums": {
@@ -2543,18 +2526,18 @@
       },
       "avg_position": 13.0,
       "best_finish": 13,
-      "peak_rating": 1492.4,
+      "peak_rating": 1492.5,
       "history": [
         {
           "cup": "Eggy 115",
           "position": 13,
-          "rating": 1492.4,
+          "rating": 1492.5,
           "lobby_size": 20
         }
       ]
     },
     {
-      "rank": 53,
+      "rank": 52,
       "name": "Phoenix",
       "rating": 1490.7,
       "cups": 1,
@@ -2577,7 +2560,7 @@
       ]
     },
     {
-      "rank": 54,
+      "rank": 53,
       "name": "incredulouspotato",
       "rating": 1490.6,
       "cups": 1,
@@ -2600,7 +2583,7 @@
       ]
     },
     {
-      "rank": 55,
+      "rank": 54,
       "name": "graysonvitek88",
       "rating": 1490.0,
       "cups": 1,
@@ -2623,7 +2606,7 @@
       ]
     },
     {
-      "rank": 56,
+      "rank": 55,
       "name": "jjwoznia",
       "rating": 1490.0,
       "cups": 1,
@@ -2646,7 +2629,7 @@
       ]
     },
     {
-      "rank": 57,
+      "rank": 56,
       "name": "CaptainD54321 (they/she)",
       "rating": 1490.0,
       "cups": 1,
@@ -2669,9 +2652,9 @@
       ]
     },
     {
-      "rank": 58,
+      "rank": 57,
       "name": "Gnomo",
-      "rating": 1489.9,
+      "rating": 1490.0,
       "cups": 1,
       "wins": 0,
       "podiums": {
@@ -2681,41 +2664,41 @@
       },
       "avg_position": 14.0,
       "best_finish": 14,
-      "peak_rating": 1489.9,
+      "peak_rating": 1490.0,
       "history": [
         {
           "cup": "Eggy 115",
           "position": 14,
-          "rating": 1489.9,
+          "rating": 1490.0,
+          "lobby_size": 20
+        }
+      ]
+    },
+    {
+      "rank": 58,
+      "name": "\u300eMagda2212\u300f",
+      "rating": 1490.0,
+      "cups": 1,
+      "wins": 0,
+      "podiums": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "avg_position": 14.0,
+      "best_finish": 14,
+      "peak_rating": 1490.0,
+      "history": [
+        {
+          "cup": "Eggy 115",
+          "position": 14,
+          "rating": 1490.0,
           "lobby_size": 20
         }
       ]
     },
     {
       "rank": 59,
-      "name": "\u300eMagda2212\u300f",
-      "rating": 1489.9,
-      "cups": 1,
-      "wins": 0,
-      "podiums": {
-        "gold": 0,
-        "silver": 0,
-        "bronze": 0
-      },
-      "avg_position": 14.0,
-      "best_finish": 14,
-      "peak_rating": 1489.9,
-      "history": [
-        {
-          "cup": "Eggy 115",
-          "position": 14,
-          "rating": 1489.9,
-          "lobby_size": 20
-        }
-      ]
-    },
-    {
-      "rank": 60,
       "name": "Meastroman",
       "rating": 1489.5,
       "cups": 1,
@@ -2738,7 +2721,7 @@
       ]
     },
     {
-      "rank": 61,
+      "rank": 60,
       "name": "deadlleg",
       "rating": 1489.5,
       "cups": 1,
@@ -2761,7 +2744,7 @@
       ]
     },
     {
-      "rank": 62,
+      "rank": 61,
       "name": "K-Nox",
       "rating": 1489.2,
       "cups": 1,
@@ -2784,7 +2767,7 @@
       ]
     },
     {
-      "rank": 63,
+      "rank": 62,
       "name": "koz",
       "rating": 1488.5,
       "cups": 1,
@@ -2807,7 +2790,7 @@
       ]
     },
     {
-      "rank": 64,
+      "rank": 63,
       "name": "Werewolf_Gaming",
       "rating": 1488.5,
       "cups": 1,
@@ -2830,7 +2813,7 @@
       ]
     },
     {
-      "rank": 65,
+      "rank": 64,
       "name": "Hellmet",
       "rating": 1488.5,
       "cups": 1,
@@ -2853,7 +2836,7 @@
       ]
     },
     {
-      "rank": 66,
+      "rank": 65,
       "name": "BB_Benji",
       "rating": 1488.5,
       "cups": 1,
@@ -2876,7 +2859,7 @@
       ]
     },
     {
-      "rank": 67,
+      "rank": 66,
       "name": "Korvoth",
       "rating": 1488.3,
       "cups": 1,
@@ -2899,7 +2882,7 @@
       ]
     },
     {
-      "rank": 68,
+      "rank": 67,
       "name": "[EEN] Nico",
       "rating": 1487.9,
       "cups": 1,
@@ -2922,7 +2905,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 68,
       "name": "Savage Package",
       "rating": 1487.6,
       "cups": 6,
@@ -2975,7 +2958,7 @@
       ]
     },
     {
-      "rank": 70,
+      "rank": 69,
       "name": "Samueras",
       "rating": 1487.5,
       "cups": 1,
@@ -2998,7 +2981,7 @@
       ]
     },
     {
-      "rank": 71,
+      "rank": 70,
       "name": "Tomixcomics",
       "rating": 1487.5,
       "cups": 1,
@@ -3021,7 +3004,7 @@
       ]
     },
     {
-      "rank": 72,
+      "rank": 71,
       "name": "Hoshu",
       "rating": 1486.9,
       "cups": 1,
@@ -3044,7 +3027,7 @@
       ]
     },
     {
-      "rank": 73,
+      "rank": 72,
       "name": "Joolson",
       "rating": 1486.9,
       "cups": 1,
@@ -3067,7 +3050,7 @@
       ]
     },
     {
-      "rank": 74,
+      "rank": 73,
       "name": "louisbadinkus",
       "rating": 1486.9,
       "cups": 1,
@@ -3090,7 +3073,7 @@
       ]
     },
     {
-      "rank": 75,
+      "rank": 74,
       "name": "ExplodedWIzard6",
       "rating": 1486.9,
       "cups": 1,
@@ -3113,7 +3096,7 @@
       ]
     },
     {
-      "rank": 76,
+      "rank": 75,
       "name": "PlaidMango",
       "rating": 1486.9,
       "cups": 1,
@@ -3136,7 +3119,7 @@
       ]
     },
     {
-      "rank": 77,
+      "rank": 76,
       "name": "Valco",
       "rating": 1486.7,
       "cups": 1,
@@ -3159,7 +3142,7 @@
       ]
     },
     {
-      "rank": 78,
+      "rank": 77,
       "name": "hazardous",
       "rating": 1486.7,
       "cups": 1,
@@ -3182,7 +3165,7 @@
       ]
     },
     {
-      "rank": 79,
+      "rank": 78,
       "name": "M4rv",
       "rating": 1486.6,
       "cups": 1,
@@ -3205,7 +3188,7 @@
       ]
     },
     {
-      "rank": 80,
+      "rank": 79,
       "name": "titobudd",
       "rating": 1486.6,
       "cups": 1,
@@ -3228,7 +3211,7 @@
       ]
     },
     {
-      "rank": 81,
+      "rank": 80,
       "name": "Timmer933",
       "rating": 1486.5,
       "cups": 1,
@@ -3251,7 +3234,7 @@
       ]
     },
     {
-      "rank": 82,
+      "rank": 81,
       "name": "BrandonMP4",
       "rating": 1485.9,
       "cups": 1,
@@ -3274,7 +3257,7 @@
       ]
     },
     {
-      "rank": 83,
+      "rank": 82,
       "name": "Applejeice",
       "rating": 1485.9,
       "cups": 4,
@@ -3315,7 +3298,7 @@
       ]
     },
     {
-      "rank": 84,
+      "rank": 83,
       "name": "TeaSea",
       "rating": 1485.7,
       "cups": 1,
@@ -3338,7 +3321,7 @@
       ]
     },
     {
-      "rank": 85,
+      "rank": 84,
       "name": "SjorsTea",
       "rating": 1485.7,
       "cups": 1,
@@ -3361,7 +3344,7 @@
       ]
     },
     {
-      "rank": 86,
+      "rank": 85,
       "name": "Dracos Vaddern",
       "rating": 1485.7,
       "cups": 1,
@@ -3380,6 +3363,29 @@
           "position": 18,
           "rating": 1485.7,
           "lobby_size": 24
+        }
+      ]
+    },
+    {
+      "rank": 86,
+      "name": "[MIB]Joe Beidl",
+      "rating": 1485.7,
+      "cups": 1,
+      "wins": 0,
+      "podiums": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "avg_position": 17.0,
+      "best_finish": 17,
+      "peak_rating": 1485.7,
+      "history": [
+        {
+          "cup": "Eggy 115",
+          "position": 17,
+          "rating": 1485.7,
+          "lobby_size": 20
         }
       ]
     },
@@ -3408,29 +3414,6 @@
     },
     {
       "rank": 88,
-      "name": "[MIB]Joe Beidl",
-      "rating": 1485.6,
-      "cups": 1,
-      "wins": 0,
-      "podiums": {
-        "gold": 0,
-        "silver": 0,
-        "bronze": 0
-      },
-      "avg_position": 17.0,
-      "best_finish": 17,
-      "peak_rating": 1485.6,
-      "history": [
-        {
-          "cup": "Eggy 115",
-          "position": 17,
-          "rating": 1485.6,
-          "lobby_size": 20
-        }
-      ]
-    },
-    {
-      "rank": 89,
       "name": "Marbles",
       "rating": 1485.5,
       "cups": 1,
@@ -3453,7 +3436,7 @@
       ]
     },
     {
-      "rank": 90,
+      "rank": 89,
       "name": "[sup]Hypoactive",
       "rating": 1485.2,
       "cups": 1,
@@ -3476,7 +3459,7 @@
       ]
     },
     {
-      "rank": 91,
+      "rank": 90,
       "name": "Wyz1324",
       "rating": 1484.8,
       "cups": 1,
@@ -3499,7 +3482,7 @@
       ]
     },
     {
-      "rank": 92,
+      "rank": 91,
       "name": "AmusedApple",
       "rating": 1484.8,
       "cups": 1,
@@ -3522,7 +3505,7 @@
       ]
     },
     {
-      "rank": 93,
+      "rank": 92,
       "name": "KillerJu1ce",
       "rating": 1484.5,
       "cups": 1,
@@ -3545,7 +3528,7 @@
       ]
     },
     {
-      "rank": 94,
+      "rank": 93,
       "name": "bog",
       "rating": 1484.5,
       "cups": 1,
@@ -3568,7 +3551,7 @@
       ]
     },
     {
-      "rank": 95,
+      "rank": 94,
       "name": "Jopo",
       "rating": 1484.2,
       "cups": 1,
@@ -3591,7 +3574,7 @@
       ]
     },
     {
-      "rank": 96,
+      "rank": 95,
       "name": "Mr Croc",
       "rating": 1484.0,
       "cups": 3,
@@ -3626,7 +3609,7 @@
       ]
     },
     {
-      "rank": 97,
+      "rank": 96,
       "name": "Axo",
       "rating": 1483.8,
       "cups": 1,
@@ -3649,7 +3632,7 @@
       ]
     },
     {
-      "rank": 98,
+      "rank": 97,
       "name": "Cheese",
       "rating": 1483.8,
       "cups": 1,
@@ -3672,7 +3655,7 @@
       ]
     },
     {
-      "rank": 99,
+      "rank": 98,
       "name": "The-D",
       "rating": 1483.8,
       "cups": 1,
@@ -3695,7 +3678,7 @@
       ]
     },
     {
-      "rank": 100,
+      "rank": 99,
       "name": "Azrael",
       "rating": 1483.5,
       "cups": 2,
@@ -3724,7 +3707,7 @@
       ]
     },
     {
-      "rank": 101,
+      "rank": 100,
       "name": "huhconduct",
       "rating": 1483.3,
       "cups": 2,
@@ -3753,7 +3736,7 @@
       ]
     },
     {
-      "rank": 102,
+      "rank": 101,
       "name": "[ZET]MicahNike",
       "rating": 1483.2,
       "cups": 1,
@@ -3776,7 +3759,7 @@
       ]
     },
     {
-      "rank": 103,
+      "rank": 102,
       "name": "b0baphettyWAP",
       "rating": 1483.1,
       "cups": 1,
@@ -3799,7 +3782,7 @@
       ]
     },
     {
-      "rank": 104,
+      "rank": 103,
       "name": "Player 1st",
       "rating": 1483.0,
       "cups": 1,
@@ -3822,7 +3805,7 @@
       ]
     },
     {
-      "rank": 105,
+      "rank": 104,
       "name": "N1ghtH4WkEd",
       "rating": 1483.0,
       "cups": 1,
@@ -3845,7 +3828,7 @@
       ]
     },
     {
-      "rank": 106,
+      "rank": 105,
       "name": "Yuu",
       "rating": 1483.0,
       "cups": 1,
@@ -3868,7 +3851,7 @@
       ]
     },
     {
-      "rank": 107,
+      "rank": 106,
       "name": "Legend",
       "rating": 1482.9,
       "cups": 1,
@@ -3891,7 +3874,7 @@
       ]
     },
     {
-      "rank": 108,
+      "rank": 107,
       "name": "Wyrlpool",
       "rating": 1482.9,
       "cups": 1,
@@ -3914,7 +3897,7 @@
       ]
     },
     {
-      "rank": 109,
+      "rank": 108,
       "name": "[WoF]TreeWars",
       "rating": 1482.9,
       "cups": 4,
@@ -3955,7 +3938,7 @@
       ]
     },
     {
-      "rank": 110,
+      "rank": 109,
       "name": "htamtac",
       "rating": 1482.6,
       "cups": 1,
@@ -3978,7 +3961,7 @@
       ]
     },
     {
-      "rank": 111,
+      "rank": 110,
       "name": "tbb300",
       "rating": 1482.5,
       "cups": 1,
@@ -4001,7 +3984,7 @@
       ]
     },
     {
-      "rank": 112,
+      "rank": 111,
       "name": "F1Y1NGDUTCHM8N",
       "rating": 1482.1,
       "cups": 1,
@@ -4024,7 +4007,7 @@
       ]
     },
     {
-      "rank": 113,
+      "rank": 112,
       "name": "Luigi Vendetta",
       "rating": 1482.1,
       "cups": 1,
@@ -4047,7 +4030,7 @@
       ]
     },
     {
-      "rank": 114,
+      "rank": 113,
       "name": "GoateeGuy",
       "rating": 1481.7,
       "cups": 1,
@@ -4070,7 +4053,7 @@
       ]
     },
     {
-      "rank": 115,
+      "rank": 114,
       "name": "AndyRoo404",
       "rating": 1481.6,
       "cups": 1,
@@ -4093,7 +4076,7 @@
       ]
     },
     {
-      "rank": 116,
+      "rank": 115,
       "name": "pannekoekbijter",
       "rating": 1481.6,
       "cups": 5,
@@ -4140,7 +4123,7 @@
       ]
     },
     {
-      "rank": 117,
+      "rank": 116,
       "name": "lucanakin",
       "rating": 1481.4,
       "cups": 2,
@@ -4169,7 +4152,7 @@
       ]
     },
     {
-      "rank": 118,
+      "rank": 117,
       "name": "B1gManM1ke",
       "rating": 1481.1,
       "cups": 1,
@@ -4192,7 +4175,7 @@
       ]
     },
     {
-      "rank": 119,
+      "rank": 118,
       "name": "Tudge Boat",
       "rating": 1481.0,
       "cups": 3,
@@ -4227,7 +4210,7 @@
       ]
     },
     {
-      "rank": 120,
+      "rank": 119,
       "name": "Coyote Bait",
       "rating": 1480.1,
       "cups": 1,
@@ -4250,7 +4233,7 @@
       ]
     },
     {
-      "rank": 121,
+      "rank": 120,
       "name": "nicolasmudd13",
       "rating": 1479.8,
       "cups": 1,
@@ -4273,7 +4256,7 @@
       ]
     },
     {
-      "rank": 122,
+      "rank": 121,
       "name": "[RABI]Yksdjcj",
       "rating": 1479.8,
       "cups": 2,
@@ -4302,7 +4285,7 @@
       ]
     },
     {
-      "rank": 123,
+      "rank": 122,
       "name": "[gaz]qweetzw",
       "rating": 1479.4,
       "cups": 1,
@@ -4325,7 +4308,7 @@
       ]
     },
     {
-      "rank": 124,
+      "rank": 123,
       "name": "wertal4848",
       "rating": 1479.4,
       "cups": 1,
@@ -4348,7 +4331,7 @@
       ]
     },
     {
-      "rank": 125,
+      "rank": 124,
       "name": "void",
       "rating": 1479.2,
       "cups": 9,
@@ -4419,7 +4402,7 @@
       ]
     },
     {
-      "rank": 126,
+      "rank": 125,
       "name": "riverman",
       "rating": 1479.2,
       "cups": 1,
@@ -4442,7 +4425,7 @@
       ]
     },
     {
-      "rank": 127,
+      "rank": 126,
       "name": "Exenis",
       "rating": 1478.9,
       "cups": 1,
@@ -4465,7 +4448,7 @@
       ]
     },
     {
-      "rank": 128,
+      "rank": 127,
       "name": "Minixerces2116",
       "rating": 1478.5,
       "cups": 1,
@@ -4488,7 +4471,7 @@
       ]
     },
     {
-      "rank": 129,
+      "rank": 128,
       "name": "Jorts",
       "rating": 1478.5,
       "cups": 1,
@@ -4511,7 +4494,7 @@
       ]
     },
     {
-      "rank": 130,
+      "rank": 129,
       "name": "Traffy",
       "rating": 1478.5,
       "cups": 1,
@@ -4534,7 +4517,7 @@
       ]
     },
     {
-      "rank": 131,
+      "rank": 130,
       "name": "Riesling",
       "rating": 1478.5,
       "cups": 1,
@@ -4557,7 +4540,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 131,
       "name": "NathWalt",
       "rating": 1478.0,
       "cups": 2,
@@ -4586,7 +4569,7 @@
       ]
     },
     {
-      "rank": 133,
+      "rank": 132,
       "name": "gundalf the grey",
       "rating": 1476.5,
       "cups": 2,
@@ -4615,7 +4598,7 @@
       ]
     },
     {
-      "rank": 134,
+      "rank": 133,
       "name": "Lamp",
       "rating": 1476.1,
       "cups": 2,
@@ -4644,7 +4627,7 @@
       ]
     },
     {
-      "rank": 135,
+      "rank": 134,
       "name": "Maki",
       "rating": 1475.0,
       "cups": 2,
@@ -4673,7 +4656,7 @@
       ]
     },
     {
-      "rank": 136,
+      "rank": 135,
       "name": "SouthMango",
       "rating": 1473.4,
       "cups": 2,
@@ -4702,7 +4685,7 @@
       ]
     },
     {
-      "rank": 137,
+      "rank": 136,
       "name": "IronDragon111000",
       "rating": 1473.2,
       "cups": 4,
@@ -4743,7 +4726,7 @@
       ]
     },
     {
-      "rank": 138,
+      "rank": 137,
       "name": "[NEWB]hostile",
       "rating": 1472.4,
       "cups": 2,
@@ -4772,9 +4755,9 @@
       ]
     },
     {
-      "rank": 139,
+      "rank": 138,
       "name": "Akane",
-      "rating": 1468.7,
+      "rating": 1468.9,
       "cups": 4,
       "wins": 0,
       "podiums": {
@@ -4807,13 +4790,13 @@
         {
           "cup": "Eggy 115",
           "position": 11,
-          "rating": 1468.7,
+          "rating": 1468.9,
           "lobby_size": 20
         }
       ]
     },
     {
-      "rank": 140,
+      "rank": 139,
       "name": "FlyBoy",
       "rating": 1468.4,
       "cups": 2,
@@ -4842,7 +4825,7 @@
       ]
     },
     {
-      "rank": 141,
+      "rank": 140,
       "name": "[ZET] zeriv",
       "rating": 1468.1,
       "cups": 2,
@@ -4871,7 +4854,7 @@
       ]
     },
     {
-      "rank": 142,
+      "rank": 141,
       "name": "[ZET] CopperFeather",
       "rating": 1467.9,
       "cups": 2,
@@ -4900,7 +4883,7 @@
       ]
     },
     {
-      "rank": 143,
+      "rank": 142,
       "name": "Sumo_Tsunami",
       "rating": 1467.4,
       "cups": 2,
@@ -4929,7 +4912,7 @@
       ]
     },
     {
-      "rank": 144,
+      "rank": 143,
       "name": "Orb Bee Bob",
       "rating": 1466.1,
       "cups": 2,
@@ -4958,7 +4941,7 @@
       ]
     },
     {
-      "rank": 145,
+      "rank": 144,
       "name": "Kilandor",
       "rating": 1465.7,
       "cups": 4,
@@ -4999,9 +4982,9 @@
       ]
     },
     {
-      "rank": 146,
+      "rank": 145,
       "name": "variableferret",
-      "rating": 1464.8,
+      "rating": 1464.9,
       "cups": 7,
       "wins": 0,
       "podiums": {
@@ -5052,13 +5035,13 @@
         {
           "cup": "Eggy 115",
           "position": 14,
-          "rating": 1464.8,
+          "rating": 1464.9,
           "lobby_size": 20
         }
       ]
     },
     {
-      "rank": 147,
+      "rank": 146,
       "name": "Jsus",
       "rating": 1461.9,
       "cups": 2,
@@ -5087,7 +5070,7 @@
       ]
     },
     {
-      "rank": 148,
+      "rank": 147,
       "name": "SkyPromp",
       "rating": 1461.7,
       "cups": 2,
@@ -5116,7 +5099,7 @@
       ]
     },
     {
-      "rank": 149,
+      "rank": 148,
       "name": "SuperHeavy",
       "rating": 1461.5,
       "cups": 16,
@@ -5229,7 +5212,7 @@
       ]
     },
     {
-      "rank": 150,
+      "rank": 149,
       "name": "[CLWN]DryDoc",
       "rating": 1456.4,
       "cups": 3,
@@ -5264,7 +5247,7 @@
       ]
     },
     {
-      "rank": 151,
+      "rank": 150,
       "name": "aizpun",
       "rating": 1441.7,
       "cups": 7,
@@ -5323,7 +5306,7 @@
       ]
     },
     {
-      "rank": 152,
+      "rank": 151,
       "name": "cucumis conditus solacii animi",
       "rating": 1440.4,
       "cups": 4,
@@ -5364,7 +5347,7 @@
       ]
     },
     {
-      "rank": 153,
+      "rank": 152,
       "name": "Dartho Mas",
       "rating": 1436.5,
       "cups": 7,
@@ -5423,7 +5406,7 @@
       ]
     },
     {
-      "rank": 154,
+      "rank": 153,
       "name": "Wheelie",
       "rating": 1435.0,
       "cups": 17,
@@ -5542,7 +5525,7 @@
       ]
     },
     {
-      "rank": 155,
+      "rank": 154,
       "name": "M4DSCOTSM4N",
       "rating": 1434.9,
       "cups": 10,
@@ -5619,7 +5602,7 @@
       ]
     },
     {
-      "rank": 156,
+      "rank": 155,
       "name": "MinMag",
       "rating": 1423.3,
       "cups": 8,
@@ -5684,7 +5667,7 @@
       ]
     },
     {
-      "rank": 157,
+      "rank": 156,
       "name": "Milk Man",
       "rating": 1415.4,
       "cups": 12,
@@ -5773,9 +5756,9 @@
       ]
     },
     {
-      "rank": 158,
+      "rank": 157,
       "name": "BrickEdwards",
-      "rating": 1405.5,
+      "rating": 1405.6,
       "cups": 20,
       "wins": 0,
       "podiums": {
@@ -5904,13 +5887,13 @@
         {
           "cup": "Eggy 115",
           "position": 17,
-          "rating": 1405.5,
+          "rating": 1405.6,
           "lobby_size": 20
         }
       ]
     },
     {
-      "rank": 159,
+      "rank": 158,
       "name": "[ZET]Sword125",
       "rating": 1373.1,
       "cups": 18,
@@ -6035,9 +6018,9 @@
       ]
     },
     {
-      "rank": 160,
+      "rank": 159,
       "name": "Shinikage221",
-      "rating": 1371.6,
+      "rating": 1371.7,
       "cups": 19,
       "wins": 0,
       "podiums": {
@@ -6160,13 +6143,13 @@
         {
           "cup": "Eggy 115",
           "position": 9,
-          "rating": 1371.6,
+          "rating": 1371.7,
           "lobby_size": 20
         }
       ]
     },
     {
-      "rank": 161,
+      "rank": 160,
       "name": "bjenk4",
       "rating": 1355.1,
       "cups": 16,
@@ -6279,9 +6262,9 @@
       ]
     },
     {
-      "rank": 162,
+      "rank": 161,
       "name": "maskeddog",
-      "rating": 1349.0,
+      "rating": 1349.1,
       "cups": 28,
       "wins": 0,
       "podiums": {
@@ -6458,15 +6441,15 @@
         {
           "cup": "Eggy 115",
           "position": 10,
-          "rating": 1349.0,
+          "rating": 1349.1,
           "lobby_size": 20
         }
       ]
     },
     {
-      "rank": 163,
+      "rank": 162,
       "name": "vectortrajector",
-      "rating": 1335.7,
+      "rating": 1335.8,
       "cups": 17,
       "wins": 0,
       "podiums": {
@@ -6577,7 +6560,7 @@
         {
           "cup": "Eggy 115",
           "position": 17,
-          "rating": 1335.7,
+          "rating": 1335.8,
           "lobby_size": 20
         }
       ]

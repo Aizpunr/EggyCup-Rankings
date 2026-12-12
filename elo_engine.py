@@ -263,7 +263,7 @@ CANONICAL = {
     'Weak_Knees': ['[COMY]Weak_Knees', 'Weak_knees', '[Burp]Weak_Knees'],
     'Wheelie': ['[ZET] Wheelie', '[ZET]Wheelie'],
     'Zachafinackus': ['[Sumo]Zachafinackus'],
-    'Heart-TGV': ['[TTR]Heart-TGV', '[T7]Heart-TGV'],
+    'Heart-TGV': ['[TTR]Heart-TGV', '[T7]Heart-TGV', '[T7]Heart', 'Heart'],
     'sailingman': ['segelnhoch3'],
     'captancraft2': ['[PINK] captancraft2'],
     # ── From Kerki canonical (Kerki/Cross-Comp regulars who also show up in Eggy) ──
